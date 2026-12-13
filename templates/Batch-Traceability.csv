@@ -1,0 +1,1 @@
+record_id,purchase_order,receipt_id,received_date,supplier,item,specification,packs,vials_per_pack,received_vials,label_lot,coa_id,coa_lot,packing_list_id,packing_list_revision,packing_list_lot,independent_report_id,discrepancy_id,decision,follow_up
