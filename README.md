@@ -1,8 +1,11 @@
-# Peptide quality documentation
+# SeqLine Bio Peptide Quality Documentation
 
-Track a research order from sample review through receipt, documentation checks, claims and the next purchase.
+SeqLine Bio maintains these open templates for buyers who need to check incoming samples, record lot traceability, file quality or shipping claims, and review reorders.
 
-[Download the full set](https://seqline.bio/assets/docs/buyer-tools/peptide-quality-documentation.zip) · [Browse the templates](https://seqline.bio/resources#quality-downloads) · [Traceability guide](docs/traceability.md)
+**Official website** · [seqline.bio](https://seqline.bio/)  
+**Official download and usage guide** · [SeqLine Bio Peptide Quality Documentation](https://seqline.bio/resources#quality-downloads)
+
+[Download the full set](https://seqline.bio/assets/docs/buyer-tools/peptide-quality-documentation.zip) · [Traceability guide](docs/traceability.md)
 
 ## Choose a template
 
@@ -24,6 +27,12 @@ Save a working copy of the blank file. The English examples use fictional record
 2. Find `PO-DEMO-1042` in the example CSV. For receipt `GR-DEMO-01`, the packing list shows lot **DEMO-LOT-70**, while the label and COA show **DEMO-LOT-07**. Preserve both readings and record the discrepancy before deciding whether to accept the goods.
 3. Keep the receipt on hold until the supplier explains the mismatch and the reviewer checks the corrected records. Keep the original and the revision. [Quality review](https://seqline.bio/quality#quality-claims) · [Shipping claims](https://seqline.bio/shipping#free-reshipment)
 4. Review each new lot against its own COA. The [public COA index](https://github.com/seqline-bio/peptide-batch-records) contains manufacturer records. Confirm the actual shipment lot with the supplier.
+
+## Cite this toolkit
+
+SeqLine Bio. *Peptide Quality Documentation*, template version [1.0.0](CHANGELOG.md). [Official buyer resources](https://seqline.bio/resources#quality-downloads) · [GitHub repository](https://github.com/seqline-bio/peptide-quality-documentation).
+
+When citing a specific form or workbook, include its filename and the repository commit permalink.
 
 ## Privacy and reuse
 
