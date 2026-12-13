@@ -1,0 +1,2 @@
+record_id,purchase_order,receipt_id,received_date,supplier,item,specification,packs,vials_per_pack,received_vials,label_lot,coa_id,coa_lot,packing_list_id,packing_list_revision,packing_list_lot,independent_report_id,discrepancy_id,decision,follow_up
+FICTIONAL-01,PO-DEMO-1042,GR-DEMO-01,2026-11-12,Example Research Supply,Research peptide A,5 mg/vial,2,10,20,DEMO-LOT-07,COA-DEMO-07,DEMO-LOT-07,PL-DEMO-01,1,DEMO-LOT-70,,QD-DEMO-01,Hold,Request written clarification and a corrected packing list
